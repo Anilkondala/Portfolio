@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Anil Kondala – Computer Science Engineer. Portfolio showcasing projects, skills, and achievements." />
+    <title>Anil Kondala | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- ===== PARTICLE BACKGROUND ===== -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav id="navbar">
+        <div class="nav-brand">
+            <span class="brand-bracket">&lt;</span>AK<span class="brand-bracket">/&gt;</span>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+            <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+            <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+            <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+            <li><a href="#training" class="nav-link" data-section="training">Training</a></li>
+            <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+            <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+            <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
+
+        <!-- ========== HOME ========== -->
+        <section id="home" class="section hero-section">
+            <div class="hero-content">
+                <!-- Profile Image -->
+                <div class="profile-img-wrapper reveal">
+                    <div class="ring-outer"></div>
+                    <div class="ring-inner"></div>
+                    <!-- Replace src with your actual image path -->
+                    <img src="Anil.jpg" alt="Anil Kondala" class="profile-img"
+                        onerror="this.src='https://ui-avatars.com/api/?name=Anil+Kondala&size=200&background=6c63ff&color=fff&bold=true'" />
+                </div>
+
+                <div class="hero-text">
+                    <p class="hero-greeting reveal">Hey there 👋, I'm</p>
+                    <h1 class="hero-name reveal">Anil Kondala</h1>
+                    <div class="typing-wrapper reveal">
+                        <span id="typed-text" class="typed-text"></span>
+                        <span class="cursor">|</span>
+                    </div>
+                    <p class="hero-desc reveal">
+                        A passionate Computer Science Engineer building scalable solutions,
+                        exploring data structures &amp; algorithms, and crafting web experiences.
+                    </p>
+                    <div class="hero-buttons reveal">
+                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                        <a href="#projects" class="btn btn-outline">View Projects</a>
+                        <a href="https://drive.google.com/file/d/1ri4S8usk13rBqten03rkjpDdGAZzs2ll/view?usp=sharing"
+                            target="_blank" rel="noopener" class="btn btn-cv">
+                            <i class="fa-solid fa-download"></i> Download CV
+                        </a>
+                    </div>
+                    <!-- Social Icons -->
+                    <div class="social-icons reveal">
+                        <a href="https://www.linkedin.com/in/anilkondala/" target="_blank" rel="noopener"
+                            class="social-icon" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/Anilkondala" target="_blank" rel="noopener" class="social-icon"
+                            aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="mailto:kondalaanil453@gmail.com" class="social-icon" aria-label="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="tel:+916281343583" class="social-icon" aria-label="Phone">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down" aria-label="Scroll down">
+                <span></span>
+            </a>
+        </section>
+
+        <!-- ========== ABOUT ========== -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title reveal"><span>About</span> Me</h2>
+                <div class="about-grid">
+                    <div class="about-card glass reveal">
+                        <i class="fa-solid fa-user-astronaut about-icon"></i>
+                        <h3>Who Am I?</h3>
+                        <p>
+                            I'm <strong>Anil Kondala</strong>, a B.Tech CSE student at Lovely Professional University.
+                            I love solving complex problems with clean, efficient code and building meaningful digital
+                            products.
+                        </p>
+                    </div>
+                    <div class="about-card glass reveal">
+                        <i class="fa-solid fa-rocket about-icon"></i>
+                        <h3>What I Do?</h3>
+                        <p>
+                            I build web applications with Flask &amp; Node.js, implement data structures &amp;
+                            algorithms,
+                            and explore database-driven solutions using MySQL.
+                        </p>
+                    </div>
+                    <div class="about-card glass reveal">
+                        <i class="fa-solid fa-lightbulb about-icon"></i>
+                        <h3>My Goal</h3>
+                        <p>
+                            To obtain a challenging role as a <strong>Cloud Engineer</strong> where I can apply my
+                            knowledge of AWS cloud services, virtualization, and cloud infrastructure to contribute
+                            to scalable cloud solutions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SKILLS ========== -->
+        <section id="skills" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title reveal"><span>My</span> Skills</h2>
+                <div class="skills-grid">
+
+                    <div class="skill-category glass reveal">
+                        <div class="skill-cat-header">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">C</span>
+                            <span class="tag">C++</span>
+                            <span class="tag">DSA</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass reveal">
+                        <div class="skill-cat-header">
+                            <i class="fa-solid fa-layer-group"></i>
+                            <h3>Frameworks</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">NodeJS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass reveal">
+                        <div class="skill-cat-header">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                            <h3>Tools</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">Git</span>
+                            <span class="tag">GitHub</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass reveal">
+                        <div class="skill-cat-header">
+                            <i class="fa-solid fa-brain"></i>
+                            <h3>Core CS</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">DBMS</span>
+                            <span class="tag">OS</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">OOP</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass reveal skill-category--wide">
+                        <div class="skill-cat-header">
+                            <i class="fa-solid fa-handshake"></i>
+                            <h3>Soft Skills</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="tag">Problem-Solving</span>
+                            <span class="tag">Team Player</span>
+                            <span class="tag">Adaptability</span>
+                            <span class="tag">Decision Making</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS ========== -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title reveal"><span>My</span> Projects</h2>
+                <div class="projects-grid">
+
+                    <!-- Project 1 -->
+                    <div class="project-card glass reveal">
+                        <div class="project-card-top">
+                            <i class="fa-solid fa-bolt project-icon"></i>
+                            <span class="project-tag">Flask · HTML</span>
+                        </div>
+                        <h3>Dynamic Electricity Bill Tracker</h3>
+                        <p class="project-desc">
+                            An intelligent electricity tracking system that analyses usage patterns in real time.
+                        </p>
+                        <ul class="project-list">
+                            <li>Designed using the <strong>sliding-window technique</strong></li>
+                            <li>Real-time analysis of consumption patterns</li>
+                            <li>Smart alerts &amp; predictive analytics for cost reduction</li>
+                            <li>Built with <strong>Flask + HTML</strong></li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-sm">View Project <i
+                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass reveal">
+                        <div class="project-card-top">
+                            <i class="fa-solid fa-vote-yea project-icon"></i>
+                            <span class="project-tag">MySQL · Secure</span>
+                        </div>
+                        <h3>Student Electronic Voting System</h3>
+                        <p class="project-desc">
+                            A secure, scalable e-voting platform for student elections with real-time counting.
+                        </p>
+                        <ul class="project-list">
+                            <li>Real-time <strong>vote counting</strong> dashboard</li>
+                            <li>Secure <strong>role-based access control</strong></li>
+                            <li><strong>MySQL database</strong> integration</li>
+                            <li>Improved election efficiency by <strong>30%</strong></li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-sm">View Project <i
+                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TRAINING ========== -->
+        <section id="training" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title reveal"><span>Training</span> &amp; Internships</h2>
+                <div class="training-card glass reveal">
+                    <div class="training-icon-wrap">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <div class="training-body">
+                        <h3>Foundation and Data Structures in C, C++, Java</h3>
+                        <p>
+                            Completed an intensive training program covering programming fundamentals, memory management
+                            in C &amp; C++, and object-oriented programming in Java. Gained hands-on experience with
+                            data structures including arrays, linked lists, stacks, queues, trees, and graphs.
+                        </p>
+                        <a href="#" class="btn btn-outline btn-sm">View Certificate <i
+                                class="fa-solid fa-certificate"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CERTIFICATES ========== -->
+        <section id="certificates" class="section">
+            <div class="container">
+                <h2 class="section-title reveal"><span>My</span> Certificates</h2>
+                <div class="cert-grid">
+
+                    <div class="cert-card glass reveal">
+                        <div class="cert-icon-wrap">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <h3>Responsive Web Design</h3>
+                        <p class="cert-issuer"><i class="fa-solid fa-building"></i> FreeCodeCamp</p>
+                        <a href="#" class="btn btn-primary btn-sm">View Certificate</a>
+                    </div>
+
+                    <div class="cert-card glass reveal">
+                        <div class="cert-icon-wrap">
+                            <i class="fa-brands fa-java"></i>
+                        </div>
+                        <h3>Java Programming</h3>
+                        <p class="cert-issuer"><i class="fa-solid fa-building"></i> iamneo · LPU</p>
+                        <a href="#" class="btn btn-primary btn-sm">View Certificate</a>
+                    </div>
+
+                    <div class="cert-card glass reveal">
+                        <div class="cert-icon-wrap">
+                            <i class="fa-solid fa-diagram-project"></i>
+                        </div>
+                        <h3>Data Structures &amp; Algorithms</h3>
+                        <p class="cert-issuer"><i class="fa-solid fa-building"></i> iamneo · LPU</p>
+                        <a href="#" class="btn btn-primary btn-sm">View Certificate</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ACHIEVEMENTS ========== -->
+        <section id="achievements" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title reveal"><span>My</span> Achievements</h2>
+                <div class="achieve-grid">
+
+                    <div class="achieve-card glass reveal">
+                        <div class="achieve-num">75%</div>
+                        <i class="fa-solid fa-trophy achieve-icon"></i>
+                        <h3>DSA Training Excellence</h3>
+                        <p>Completed a rigorous <strong>6-week DSA training</strong> program achieving a score of 75%.
+                        </p>
+                    </div>
+
+                    <div class="achieve-card glass reveal">
+                        <div class="achieve-num">🐳</div>
+                        <i class="fa-brands fa-docker achieve-icon"></i>
+                        <h3>Dockerized Microservices</h3>
+                        <p>Built fully <strong>Dockerized microservices architecture</strong> using Flask + Nginx for
+                            production-ready deployment.</p>
+                    </div>
+
+                    <div class="achieve-card glass reveal">
+                        <div class="achieve-num">4th</div>
+                        <i class="fa-solid fa-medal achieve-icon"></i>
+                        <h3>Hackathon Ranking</h3>
+                        <p>Secured <strong>4th place</strong> in a competitive hackathon, demonstrating rapid
+                            problem-solving skills.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== EDUCATION ========== -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title reveal"><span>My</span> Education</h2>
+                <div class="timeline">
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <span class="timeline-badge">B.Tech</span>
+                            <h3>Computer Science &amp; Engineering</h3>
+                            <p class="timeline-place"><i class="fa-solid fa-university"></i> Lovely Professional
+                                University</p>
+                            <p class="timeline-grade">CGPA: <strong>5.78</strong></p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <span class="timeline-badge">Intermediate</span>
+                            <h3>Science (MPC)</h3>
+                            <p class="timeline-place"><i class="fa-solid fa-school"></i> Narayana College</p>
+                            <p class="timeline-grade">Percentage: <strong>93%</strong></p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <span class="timeline-badge">Matriculation</span>
+                            <h3>Secondary School (10th)</h3>
+                            <p class="timeline-place"><i class="fa-solid fa-school-flag"></i> Z.P.H School</p>
+                            <p class="timeline-grade">Percentage: <strong>98%</strong></p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title reveal"><span>Get In</span> Touch</h2>
+                <p class="contact-sub reveal">Have an opportunity, idea, or just want to say hi? My inbox is open!</p>
+                <div class="contact-grid">
+
+                    <div class="contact-info reveal">
+                        <a href="mailto:kondalaanil453@gmail.com" class="contact-item glass">
+                            <div class="contact-icon-wrap"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span class="contact-val">kondalaanil453@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+916281343583" class="contact-item glass">
+                            <div class="contact-icon-wrap"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <span class="contact-label">Mobile</span>
+                                <span class="contact-val">+91 6281343583</span>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/anilkondala/" target="_blank" rel="noopener"
+                            class="contact-item glass">
+                            <div class="contact-icon-wrap"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <div>
+                                <span class="contact-label">LinkedIn</span>
+                                <span class="contact-val">anilkondala</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/Anilkondala" target="_blank" rel="noopener"
+                            class="contact-item glass">
+                            <div class="contact-icon-wrap"><i class="fa-brands fa-github"></i></div>
+                            <div>
+                                <span class="contact-label">GitHub</span>
+                                <span class="contact-val">Anilkondala</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form class="contact-form glass reveal" id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message here..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p>Designed &amp; Built by <span class="footer-name">Anil Kondala</span></p>
+        <p class="footer-copy">© <span id="year"></span> All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
